@@ -1,0 +1,238 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>STS 12 Days of Christmas · Budget Rebalance Tracker</title>
+<style>
+:root { --fg:#1d2420; --muted:#5d6862; --bg:#fbfaf7; --panel:#f2f1ec; --line:#dedcd3; --ok:#2f7d4f; --warn:#b7791f; --bad:#b3412f; --accent:#2c6e8f;
+  --sans: Inter, system-ui, -apple-system, "Segoe UI", sans-serif; --serif: "Source Serif 4", Georgia, serif; --r:10px; }
+@media (prefers-color-scheme: dark) { :root { --fg:#e8ece9; --muted:#a2aca6; --bg:#141816; --panel:#1c211e; --line:#2e3531; --ok:#5fbf86; --warn:#e0a84a; --bad:#e57663; --accent:#6fb3d6; color-scheme: dark; } }
+body { background:var(--bg); color:var(--fg); font:14.5px/1.45 var(--sans); margin:0; }
+.wrap { max-width:1180px; margin:0 auto; padding:28px max(16px, env(safe-area-inset-right, 0px)) 48px max(16px, env(safe-area-inset-left, 0px)); display:flex; flex-direction:column; gap:32px; }
+.eyebrow { font-size:12.5px; color:var(--muted); letter-spacing:.06em; text-transform:uppercase; margin:0; }
+h1 { font-family:var(--serif); font-weight:400; font-size:30px; margin:4px 0 8px; text-wrap:balance; }
+.lede { margin:0; max-width:72ch; line-height:1.55; font-size:16px; }
+.lede b { font-variant-numeric:tabular-nums; }
+.meta { margin:8px 0 0; color:var(--muted); font-size:12.5px; display:flex; gap:12px; align-items:center; flex-wrap:wrap; }
+button { font:600 13.5px var(--sans); padding:8px 14px; border-radius:8px; border:0; background:var(--ok); color:#fff; cursor:pointer; }
+button[disabled] { opacity:.6; cursor:wait; }
+.tiles { display:grid; grid-template-columns:repeat(auto-fit, minmax(190px, 1fr)); gap:14px; }
+.tile { background:var(--panel); border:1px solid var(--line); border-radius:var(--r); padding:16px; display:flex; flex-direction:column; gap:4px; }
+.tile h3 { margin:0; font-size:12.5px; font-weight:600; color:var(--muted); }
+.big { font-family:var(--serif); font-size:30px; font-variant-numeric:tabular-nums; }
+.sub { font-size:12.5px; color:var(--muted); }
+.tile.hero { border-width:2px; }
+.tile.hero.move { border-color:var(--warn); } .tile.hero.move .big { color:var(--warn); }
+.tile.hero.ok { border-color:var(--ok); } .tile.hero.ok .big { color:var(--ok); }
+.tile.hero.over { border-color:var(--bad); } .tile.hero.over .big { color:var(--bad); }
+section { display:flex; flex-direction:column; gap:8px; min-width:0; }
+h2 { margin:0; font-size:18px; font-weight:600; }
+.note { margin:0; color:var(--muted); font-size:12.5px; max-width:80ch; }
+.controls { display:flex; gap:16px; flex-wrap:wrap; align-items:center; font-size:13px; }
+.controls label { display:flex; gap:6px; align-items:center; }
+select { font:13px var(--sans); padding:4px 6px; border-radius:6px; border:1px solid var(--line); background:var(--bg); color:var(--fg); }
+.tw { overflow-x:auto; border:1px solid var(--line); border-radius:var(--r); }
+table { border-collapse:collapse; width:100%; font-size:12.5px; font-variant-numeric:tabular-nums; }
+th, td { padding:8px 10px; text-align:right; white-space:nowrap; border-bottom:1px solid var(--line); }
+th { color:var(--muted); font-weight:600; background:var(--panel); }
+th.l, td.l { text-align:left; }
+td.set { white-space:normal; min-width:200px; }
+tbody tr:last-child td { border-bottom:0; }
+tfoot td { font-weight:600; background:var(--panel); border-top:1px solid var(--line); border-bottom:0; }
+tr.sim td { background:color-mix(in srgb, var(--warn) 10%, transparent); }
+tr.off td { color:var(--muted); }
+td.add { color:var(--ok); font-weight:600; }
+.pill { display:inline-block; padding:1px 8px; border-radius:999px; border:1px solid var(--line); color:var(--muted); }
+.pill.running { color:var(--ok); border-color:var(--ok); }
+.pill.paused { color:var(--bad); border-color:var(--bad); }
+.pill.draft { border-style:dashed; }
+.pill.issue { color:var(--warn); border-color:var(--warn); }
+.steps { margin:0; padding-left:1.3em; line-height:1.7; }
+.steps b { font-variant-numeric:tabular-nums; }
+.empty { padding:14px; color:var(--muted); font-size:13px; }
+details { font-size:12.5px; color:var(--muted); }
+details summary { cursor:pointer; color:var(--fg); }
+details ul { margin:8px 0 0; padding-left:1.2em; line-height:1.6; max-width:85ch; }
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <p class="eyebrow">School of Traditional Skills · Meta Ads · Countdown to Christmas 2026</p>
+    <h1>Budget Rebalance Tracker</h1>
+    <p class="lede" id="lede">Loading…</p>
+    <p class="meta"><span id="updated"></span><button id="refresh" type="button" hidden>Refresh numbers</button><span id="rmsg"></span></p>
+  </header>
+
+  <div class="tiles" id="tiles"></div>
+
+  <section>
+    <h2>Where to move it</h2>
+    <p class="note" id="movenote"></p>
+    <div class="controls">
+      <label>Split by <select id="weight">
+        <option value="days">Days each ad set has left (keeps daily pace even)</option>
+        <option value="equal">Equal amount to each</option>
+        <option value="rev">Hyros revenue so far (back the winners)</option>
+      </select></label>
+      <span class="sub">Untick an ad set to leave it out.</span>
+    </div>
+    <div class="tw"><table id="recv"></table></div>
+    <ol class="steps" id="steps"></ol>
+  </section>
+
+  <section>
+    <h2>Every ad set against the plan</h2>
+    <p class="note">Tick <b>paused</b> on a live ad set to see what pausing it now would free up. Tick <b>coming back on</b> on a paused ad set you plan to turn back on, so its budget counts as spending. Both only change this page, nothing in Meta.</p>
+    <div class="tw"><table id="all"></table></div>
+  </section>
+
+  <section>
+    <h2>Budget and on/off changes so far</h2>
+    <div class="tw"><table id="log"></table></div>
+  </section>
+
+  <details>
+    <summary>How the numbers work</summary>
+    <ul>
+      <li><b>Plan</b> is the launch budget: 12 classes at $400, 13 All Classes Gift at $800 and 14 Eggnog 40 at $400, $6,000 in all.</li>
+      <li>A paused ad set marked <b>coming back on</b> counts its full current lifetime budget, because it will spend it once it is back on. 13 All Classes Gift starts marked that way.</li>
+      <li>An ad set that is not in the plan (13 All Classes Gift - Copy, which replaces the paused original 13) counts its full budget while it is running or scheduled; the paused original 13 counts only what it spent.</li>
+      <li>A <b>paused</b> or <b>ended</b> ad set only counts what it already spent. The rest of its lifetime budget will never spend, so it is the money that needs a new home.</li>
+      <li>A <b>running, scheduled or draft</b> ad set counts its full current lifetime budget, on the assumption Meta spends it by the end date.</li>
+      <li><b>To move</b> = $6,000 minus what is committed. Raising the lifetime budgets of the ticked ad sets by the amounts shown brings the campaign back to $6,000.</li>
+      <li>Spend and budgets come from Meta. Sales and revenue are Hyros last click at ad set level, the same as the main Christmas dashboard. ROAS = Hyros revenue ÷ Meta spend.</li>
+      <li>Ad sets 11 and 12 are drafts the Meta API cannot read, so their budget and dates come from the launch log until they are published.</li>
+      <li>Days left run from now (or the start date, if later) to the end date, in Pacific time.</li>
+    </ul>
+  </details>
+</div>
+
+<script>
+const $ = id => document.getElementById(id);
+const usd = (v, c) => (v < 0 ? '-' : '') + '$' + Math.abs(v).toLocaleString('en-US', { minimumFractionDigits: c ? 2 : 0, maximumFractionDigits: c ? 2 : 0 });
+const short = n => n.split('|').pop().trim();
+const pt = s => new Date(s).toLocaleString('en-US', { timeZone: 'America/Los_Angeles', month: 'short', day: 'numeric', hour: 'numeric', minute: '2-digit' }) + ' PT';
+const day = s => new Date(s).toLocaleDateString('en-US', { timeZone: 'America/Los_Angeles', month: 'short', day: 'numeric' });
+const PAUSED = new Set(['PAUSED', 'ADSET_PAUSED', 'CAMPAIGN_PAUSED', 'ARCHIVED', 'DELETED']);
+let D, sim = new Set(), skip = new Set(), back = null;
+
+function classify(r, now) {
+  const st = Date.parse(r.start_time), en = Date.parse(r.end_time);
+  if (sim.has(r.id)) return 'sim';
+  if (PAUSED.has(r.status) && back.has(r.id) && en > now) return 'back';
+  if (PAUSED.has(r.status)) return 'paused';
+  if (en <= now) return 'ended';
+  if (r.status === 'DRAFT') return 'draft';
+  if (r.status !== 'ACTIVE') return 'issue';
+  return st > now ? 'scheduled' : 'running';
+}
+const LABEL = { back: 'Paused, coming back on', sim: 'What if paused', paused: 'Paused', ended: 'Ended', draft: 'Draft', issue: 'Check in Meta', scheduled: 'Scheduled', running: 'Running' };
+const PILL = { back: 'issue', sim: 'paused', paused: 'paused', ended: '', draft: 'draft', issue: 'issue', scheduled: '', running: 'running' };
+
+function render() {
+  const now = Date.now(), plan = D.plan_total;
+  const rows = D.adsets.map(r => {
+    const k = classify(r, now), locked = ['sim', 'paused', 'ended'].includes(k);
+    const st = Date.parse(r.start_time), en = Date.parse(r.end_time);
+    return { ...r, k, locked, committed: locked ? r.spent : r.budget, left: locked && r.plan ? Math.max(r.budget - r.spent, 0) : 0,
+             days: locked ? 0 : Math.max((en - Math.max(now, st)) / 864e5, 0), roas: r.spent ? r.hyros_revenue / r.spent : null };
+  }).sort((a, b) => a.name.split('|').pop().localeCompare(b.name.split('|').pop()));
+  const committed = rows.reduce((s, r) => s + r.committed, 0);
+  const gap = Math.round((plan - committed) * 100) / 100;
+  const stranded = rows.reduce((s, r) => s + r.left, 0);
+  const spent = rows.reduce((s, r) => s + r.spent, 0);
+  const lockedRows = rows.filter(r => r.locked && r.left > 0.005);
+
+  // allocation
+  const recv = rows.filter(r => !r.locked && r.days > 0 && r.k !== 'back');
+  const mode = $('weight').value, on = recv.filter(r => !skip.has(r.id));
+  let w = on.map(r => mode === 'equal' ? 1 : mode === 'rev' ? r.hyros_revenue : r.days);
+  if (!w.some(x => x > 0)) w = on.map(r => r.days || 1);
+  const wsum = w.reduce((a, b) => a + b, 0), give = Math.max(Math.round(gap), 0), add = {};
+  on.forEach((r, i) => add[r.id] = Math.floor(give * w[i] / (wsum || 1)));
+  let rem = give - Object.values(add).reduce((a, b) => a + b, 0);
+  on.map((r, i) => [r.id, w[i]]).sort((a, b) => b[1] - a[1]).forEach(([id]) => { if (rem > 0) { add[id]++; rem--; } });
+
+  // header + tiles
+  $('updated').textContent = 'Numbers pulled ' + pt(D.updated) + '.';
+  const hero = Math.abs(gap) < 1 ? 'ok' : gap > 0 ? 'move' : 'over';
+  $('lede').innerHTML = hero === 'ok'
+    ? `All <b>${usd(plan)}</b> of the plan is committed. Nothing needs moving right now.`
+    : hero === 'move'
+      ? `Paused or ended ad sets are holding <b>${usd(stranded, 1)}</b> that will never spend. After what you have already moved, <b>${usd(gap, 1)}</b> still needs a new home to keep the campaign at <b>${usd(plan)}</b>.`
+      : `Committed budgets are <b>${usd(-gap, 1)}</b> above the <b>${usd(plan)}</b> plan. Trim a budget if you want to stay at plan.`;
+  $('tiles').innerHTML = [
+    ['Original plan', usd(plan), '14 ad sets as launched Dec 2'],
+    ['Stuck on paused or ended ad sets', usd(stranded, 1), `${lockedRows.length} ad set${lockedRows.length === 1 ? '' : 's'}: budget they will not spend` + (rows.some(r => r.k === 'back') ? ` (not counting ${rows.filter(r => r.k === 'back').map(r => short(r.name).slice(0, 2)).join(', ')}, coming back on)` : '')],
+    ['Committed now', usd(committed, 1), `${usd(spent, 1)} spent so far`],
+    [hero === 'over' ? 'Over plan by' : 'Still to move', usd(Math.abs(gap) < 1 ? 0 : Math.abs(gap), 1), hero === 'move' ? `spread over ${on.length} ad set${on.length === 1 ? '' : 's'} below` : hero === 'ok' ? 'on plan' : 'above plan', hero],
+  ].map(([h, b, s, c]) => `<div class="tile${c ? ' hero ' + c : ''}"><h3>${h}</h3><div class="big">${b}</div><div class="sub">${s}</div></div>`).join('');
+
+  // receivers
+  $('movenote').textContent = hero === 'move'
+    ? 'Raise each ticked ad set\'s lifetime budget in Ads Manager to the New lifetime budget shown. Only running, scheduled and draft ad sets with days left can take budget.'
+    : 'Nothing to move right now. If you pause an ad set, refresh and this table will show where its leftover budget should go.';
+  $('recv').innerHTML = `<thead><tr><th class="l">Use</th><th class="l">Ad set</th><th class="l">Status</th><th class="l">Ends</th><th>Days left</th><th>Spent</th><th>Hyros rev</th><th>ROAS</th><th>Current budget</th><th>Add</th><th>New lifetime budget</th><th>New daily pace</th></tr></thead><tbody>` +
+    (recv.length ? recv.map(r => {
+      const a = add[r.id] || 0, nb = r.budget + a, off = skip.has(r.id);
+      return `<tr class="${off ? 'off' : ''}"><td class="l"><input type="checkbox" data-skip="${r.id}" ${off ? '' : 'checked'} aria-label="Use ${short(r.name)}"></td><td class="l set">${short(r.name)}</td><td class="l"><span class="pill ${PILL[r.k]}">${LABEL[r.k]}</span></td><td class="l">${day(r.end_time)}</td><td>${r.days.toFixed(1)}</td><td>${usd(r.spent, 1)}</td><td>${usd(r.hyros_revenue)}</td><td>${r.roas == null ? '–' : r.roas.toFixed(2)}</td><td>${usd(r.budget)}</td><td class="add">${a ? '+' + usd(a) : '–'}</td><td><b>${usd(nb)}</b></td><td>${usd((nb - r.spent) / Math.max(r.days, 0.01))}/day</td></tr>`;
+    }).join('') : `<tr><td colspan="12" class="empty">No ad set has days left to take budget.</td></tr>`) +
+    `</tbody><tfoot><tr><td></td><td class="l">Total</td><td colspan="7"></td><td>${give ? '+' + usd(give) : '–'}</td><td colspan="2"></td></tr></tfoot>`;
+  const moves = on.filter(r => add[r.id]);
+  $('steps').innerHTML = hero === 'move' && moves.length
+    ? moves.map(r => `<li>${short(r.name)}: lifetime budget <b>${usd(r.budget)}</b> → <b>${usd(r.budget + add[r.id])}</b></li>`).join('')
+    : hero === 'move' ? '<li>Tick at least one ad set to get a split.</li>' : '';
+
+  // all ad sets
+  let t = { plan: 0, budget: 0, spent: 0, committed: 0, left: 0, sales: 0, rev: 0 };
+  $('all').innerHTML = `<thead><tr><th class="l">What if</th><th class="l">Ad set</th><th class="l">Status</th><th class="l">Dates</th><th>Plan</th><th>Current budget</th><th>Spent</th><th>Counts toward plan</th><th>Left stranded</th><th>Hyros sales</th><th>Hyros rev</th><th>ROAS</th></tr></thead><tbody>` +
+    rows.map(r => {
+      t.plan += r.plan; t.budget += r.budget; t.spent += r.spent; t.committed += r.committed; t.left += r.left; t.sales += r.hyros_sales; t.rev += r.hyros_revenue;
+      const can = ['running', 'scheduled', 'draft', 'issue', 'sim'].includes(r.k), canBack = (r.k === 'paused' || r.k === 'back') && Date.parse(r.end_time) > now;
+      const tog = can ? `<label><input type="checkbox" data-sim="${r.id}" ${r.k === 'sim' ? 'checked' : ''}> paused</label>` : canBack ? `<label><input type="checkbox" data-back="${r.id}" ${r.k === 'back' ? 'checked' : ''}> coming back on</label>` : '';
+      return `<tr class="${r.k === 'sim' ? 'sim' : ''}"><td class="l">${tog}</td><td class="l set">${short(r.name)}</td><td class="l"><span class="pill ${PILL[r.k]}">${LABEL[r.k]}</span></td><td class="l">${day(r.start_time)} to ${day(r.end_time)}</td><td>${r.plan ? usd(r.plan) : /copy/i.test(r.name) ? 'Replaces 13' : 'Not in plan'}</td><td>${usd(r.budget)}</td><td>${usd(r.spent, 1)}</td><td>${usd(r.committed, 1)}</td><td>${r.left ? usd(r.left, 1) : '–'}</td><td>${r.hyros_sales}</td><td>${usd(r.hyros_revenue)}</td><td>${r.roas == null ? '–' : r.roas.toFixed(2)}</td></tr>`;
+    }).join('') +
+    `</tbody><tfoot><tr><td></td><td class="l">Total</td><td colspan="2"></td><td>${usd(t.plan)}</td><td>${usd(t.budget)}</td><td>${usd(t.spent, 1)}</td><td>${usd(t.committed, 1)}</td><td>${usd(t.left, 1)}</td><td>${t.sales}</td><td>${usd(t.rev)}</td><td>${t.spent ? (t.rev / t.spent).toFixed(2) : '–'}</td></tr></tfoot>`;
+
+  // change log
+  const names = Object.fromEntries(D.adsets.map(r => [r.id, short(r.name)]));
+  $('log').innerHTML = `<thead><tr><th class="l">When</th><th class="l">Ad set</th><th class="l">Change</th><th>Difference</th></tr></thead><tbody>` +
+    (D.log.length ? D.log.slice().reverse().map(l => l.kind === 'budget'
+      ? `<tr><td class="l">${pt(l.time)}</td><td class="l set">${names[l.id]}</td><td class="l">Lifetime budget ${usd(l.old)} → ${usd(l.new)}</td><td class="${l.new > l.old ? 'add' : ''}">${l.new > l.old ? '+' : ''}${usd(l.new - l.old)}</td></tr>`
+      : `<tr><td class="l">${pt(l.time)}</td><td class="l set">${names[l.id]}</td><td class="l">${l.new === 'Inactive' ? 'Paused' : 'Turned on'}</td><td>–</td></tr>`).join('')
+      : `<tr><td colspan="4" class="empty">No changes yet.</td></tr>`) + '</tbody>';
+}
+
+document.addEventListener('change', e => {
+  const s = e.target.dataset.sim, k = e.target.dataset.skip, b = e.target.dataset.back;
+  if (s) e.target.checked ? sim.add(s) : sim.delete(s);
+  if (b) { e.target.checked ? back.add(b) : back.delete(b); localStorage.setItem('xmas26-back-v2', JSON.stringify([...back])); }
+  if (k) e.target.checked ? skip.delete(k) : skip.add(k);
+  if (s || k || b || e.target.id === 'weight') render();
+});
+
+async function load() {
+  D = await (await fetch('data.json', { cache: 'no-store' })).json();
+  if (!back) { const saved = localStorage.getItem('xmas26-back-v2'); back = new Set(saved ? JSON.parse(saved) : D.coming_back || []); }
+  render();
+}
+if (location.protocol.startsWith('http') && ['localhost', '127.0.0.1'].includes(location.hostname)) {
+  const b = $('refresh'), m = $('rmsg');
+  b.hidden = false;
+  b.onclick = async () => {
+    b.disabled = true; b.textContent = 'Pulling…'; m.textContent = 'Fresh numbers from Meta and Hyros, about 20 seconds.';
+    try {
+      const r = await fetch('/refresh', { method: 'POST' }), j = await r.json();
+      if (!r.ok || !j.ok) throw new Error(j.error || 'HTTP ' + r.status);
+      m.textContent = ''; await load();
+    } catch (e) { m.textContent = 'Refresh failed: ' + e.message; }
+    b.disabled = false; b.textContent = 'Refresh numbers';
+  };
+}
+load().catch(e => { $('lede').textContent = 'Could not load data.json: ' + e.message; });
+</script>
+</body>
+</html>

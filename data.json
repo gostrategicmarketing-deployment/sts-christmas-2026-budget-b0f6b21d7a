@@ -1,0 +1,287 @@
+{
+ "updated": "2026-12-05T16:10:16+00:00",
+ "plan_total": 6000,
+ "coming_back": [],
+ "adsets": [
+  {
+   "id": "120257494257840602",
+   "name": "12-02-26 | Christmas 2026 | 13 All Classes Gift - Copy",
+   "status": "ACTIVE",
+   "start_time": "2026-12-14T08:51:00-08:00",
+   "end_time": "2026-12-23T23:59:00-08:00",
+   "budget": 600.0,
+   "spent": 0.0,
+   "plan": 0,
+   "hyros_sales": 0,
+   "hyros_revenue": 0.0
+  },
+  {
+   "id": "120257433041470602",
+   "name": "12-25-26 | Christmas 2026 | 14 Eggnog 40",
+   "status": "ACTIVE",
+   "start_time": "2026-12-25T00:00:00-08:00",
+   "end_time": "2026-12-31T23:59:00-08:00",
+   "budget": 400.0,
+   "spent": 0.0,
+   "plan": 400,
+   "hyros_sales": 0,
+   "hyros_revenue": 0.0
+  },
+  {
+   "id": "120257433041220602",
+   "name": "12-02-26 | Christmas 2026 | 13 All Classes Gift",
+   "status": "PAUSED",
+   "start_time": "2026-12-02T05:19:00-08:00",
+   "end_time": "2026-12-23T23:59:00-08:00",
+   "budget": 624.0,
+   "spent": 21.98,
+   "plan": 800,
+   "hyros_sales": 2,
+   "hyros_revenue": 58.0
+  },
+  {
+   "id": "120257433040780602",
+   "name": "12-18-26 | Christmas 2026 | 10 Vegetable Fermentation",
+   "status": "ACTIVE",
+   "start_time": "2026-12-18T05:19:00-08:00",
+   "end_time": "2026-12-21T23:59:00-08:00",
+   "budget": 400.0,
+   "spent": 0.0,
+   "plan": 400,
+   "hyros_sales": 0,
+   "hyros_revenue": 0.0
+  },
+  {
+   "id": "120257433040710602",
+   "name": "12-16-26 | Christmas 2026 | 09 Everyday Bread Baking",
+   "status": "ACTIVE",
+   "start_time": "2026-12-16T05:19:00-08:00",
+   "end_time": "2026-12-19T23:59:00-08:00",
+   "budget": 400.0,
+   "spent": 0.0,
+   "plan": 400,
+   "hyros_sales": 0,
+   "hyros_revenue": 0.0
+  },
+  {
+   "id": "120257433040080602",
+   "name": "12-14-26 | Christmas 2026 | 08 Raising Pastured Meat Chickens",
+   "status": "ACTIVE",
+   "start_time": "2026-12-14T05:19:00-08:00",
+   "end_time": "2026-12-17T23:59:00-08:00",
+   "budget": 400.0,
+   "spent": 0.0,
+   "plan": 400,
+   "hyros_sales": 0,
+   "hyros_revenue": 0.0
+  },
+  {
+   "id": "120257433039440602",
+   "name": "12-12-26 | Christmas 2026 | 07 Herbal First Aid",
+   "status": "ACTIVE",
+   "start_time": "2026-12-12T05:19:00-08:00",
+   "end_time": "2026-12-15T23:59:00-08:00",
+   "budget": 400.0,
+   "spent": 0.0,
+   "plan": 400,
+   "hyros_sales": 0,
+   "hyros_revenue": 0.0
+  },
+  {
+   "id": "120257433039360602",
+   "name": "12-11-26 | Christmas 2026 | 06 Artisanal Cheeses",
+   "status": "ACTIVE",
+   "start_time": "2026-12-11T05:19:00-08:00",
+   "end_time": "2026-12-14T23:59:00-08:00",
+   "budget": 400.0,
+   "spent": 0.0,
+   "plan": 400,
+   "hyros_sales": 0,
+   "hyros_revenue": 0.0
+  },
+  {
+   "id": "120257433038770602",
+   "name": "12-09-26 | Christmas 2026 | 05 Pressure Canning",
+   "status": "ACTIVE",
+   "start_time": "2026-12-09T05:19:00-08:00",
+   "end_time": "2026-12-12T23:59:00-08:00",
+   "budget": 400.0,
+   "spent": 0.0,
+   "plan": 400,
+   "hyros_sales": 0,
+   "hyros_revenue": 0.0
+  },
+  {
+   "id": "120257433038530602",
+   "name": "12-07-26 | Christmas 2026 | 04 Dehydrating",
+   "status": "ACTIVE",
+   "start_time": "2026-12-07T05:19:00-08:00",
+   "end_time": "2026-12-10T23:59:00-08:00",
+   "budget": 400.0,
+   "spent": 0.0,
+   "plan": 400,
+   "hyros_sales": 0,
+   "hyros_revenue": 0.0
+  },
+  {
+   "id": "120257433037750602",
+   "name": "12-05-26 | Christmas 2026 | 03 Backyard Chickens",
+   "status": "ACTIVE",
+   "start_time": "2026-12-05T05:19:00-08:00",
+   "end_time": "2026-12-08T23:59:00-08:00",
+   "budget": 400.0,
+   "spent": 10.48,
+   "plan": 400,
+   "hyros_sales": 0,
+   "hyros_revenue": 0.0
+  },
+  {
+   "id": "120257433037700602",
+   "name": "12-04-26 | Christmas 2026 | 02 Traditional Sourdough",
+   "status": "PAUSED",
+   "start_time": "2026-12-04T05:19:00-08:00",
+   "end_time": "2026-12-07T23:59:00-08:00",
+   "budget": 320.0,
+   "spent": 83.27,
+   "plan": 400,
+   "hyros_sales": 4,
+   "hyros_revenue": 125.0
+  },
+  {
+   "id": "120257432984750602",
+   "name": "12-02-26 | Christmas 2026 | 01 Herbal Cold and Flu Remedies",
+   "status": "ACTIVE",
+   "start_time": "2026-12-02T05:19:00-08:00",
+   "end_time": "2026-12-07T23:59:00-08:00",
+   "budget": 944.0,
+   "spent": 345.66,
+   "plan": 400,
+   "hyros_sales": 52,
+   "hyros_revenue": 1487.0
+  },
+  {
+   "id": "120257433040980602",
+   "name": "12-21-26 | Christmas 2026 | 11 Bulk Pantry",
+   "status": "DRAFT",
+   "start_time": "2026-12-21T05:19:00-08:00",
+   "end_time": "2026-12-27T23:59:00-08:00",
+   "budget": 400.0,
+   "spent": 0.0,
+   "plan": 400,
+   "hyros_sales": 0,
+   "hyros_revenue": 0.0
+  },
+  {
+   "id": "120257433041150602",
+   "name": "12-23-26 | Christmas 2026 | 12 Survival Gardening",
+   "status": "DRAFT",
+   "start_time": "2026-12-23T05:19:00-08:00",
+   "end_time": "2026-12-29T23:59:00-08:00",
+   "budget": 400.0,
+   "spent": 0.0,
+   "plan": 400,
+   "hyros_sales": 0,
+   "hyros_revenue": 0.0
+  }
+ ],
+ "log": [
+  {
+   "time": "2026-12-02T16:51:04+00:00",
+   "id": "120257433041220602",
+   "kind": "status",
+   "old": "Active",
+   "new": "Inactive"
+  },
+  {
+   "time": "2026-12-02T16:57:21+00:00",
+   "id": "120257433041220602",
+   "kind": "status",
+   "old": "Inactive",
+   "new": "Active"
+  },
+  {
+   "time": "2026-12-02T16:57:23+00:00",
+   "id": "120257494257840602",
+   "kind": "status",
+   "old": "Active",
+   "new": "Inactive"
+  },
+  {
+   "time": "2026-12-03T00:53:37+00:00",
+   "id": "120257433041220602",
+   "kind": "status",
+   "old": "Active",
+   "new": "Inactive"
+  },
+  {
+   "time": "2026-12-03T00:53:55+00:00",
+   "id": "120257432984750602",
+   "kind": "budget",
+   "old": 400.0,
+   "new": 480.0
+  },
+  {
+   "time": "2026-12-03T18:00:13+00:00",
+   "id": "120257433041220602",
+   "kind": "budget",
+   "old": 800.0,
+   "new": 624.0
+  },
+  {
+   "time": "2026-12-03T18:05:30+00:00",
+   "id": "120257432984750602",
+   "kind": "budget",
+   "old": 480.0,
+   "new": 576.0
+  },
+  {
+   "time": "2026-12-04T18:30:18+00:00",
+   "id": "120257433037700602",
+   "kind": "budget",
+   "old": 400.0,
+   "new": 320.0
+  },
+  {
+   "time": "2026-12-04T18:30:32+00:00",
+   "id": "120257432984750602",
+   "kind": "budget",
+   "old": 576.0,
+   "new": 656.0
+  },
+  {
+   "time": "2026-12-05T12:53:25+00:00",
+   "id": "120257433037700602",
+   "kind": "status",
+   "old": "Active",
+   "new": "Inactive"
+  },
+  {
+   "time": "2026-12-05T12:54:10+00:00",
+   "id": "120257432984750602",
+   "kind": "budget",
+   "old": 656.0,
+   "new": 787.0
+  },
+  {
+   "time": "2026-12-05T15:08:42+00:00",
+   "id": "120257494257840602",
+   "kind": "budget",
+   "old": 800.0,
+   "new": 600.0
+  },
+  {
+   "time": "2026-12-05T15:08:55+00:00",
+   "id": "120257494257840602",
+   "kind": "status",
+   "old": "Inactive",
+   "new": "Active"
+  },
+  {
+   "time": "2026-12-05T15:09:17+00:00",
+   "id": "120257432984750602",
+   "kind": "budget",
+   "old": 787.0,
+   "new": 944.0
+  }
+ ]
+}
