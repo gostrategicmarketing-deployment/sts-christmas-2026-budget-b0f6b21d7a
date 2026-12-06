@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06T12:34:54+00:00",
+ "updated": "2026-12-06T13:35:22+00:00",
  "plan_total": 6000,
  "coming_back": [],
  "adsets": [
@@ -126,11 +126,11 @@
   {
    "id": "120257433037750602",
    "name": "12-05-26 | Christmas 2026 | 03 Backyard Chickens",
-   "status": "ACTIVE",
+   "status": "PAUSED",
    "start_time": "2026-12-05T05:19:00-08:00",
    "end_time": "2026-12-08T23:59:00-08:00",
    "budget": 400.0,
-   "spent": 82.13,
+   "spent": 87.18,
    "plan": 400,
    "hyros_sales": 1,
    "hyros_revenue": 29.0
@@ -138,9 +138,9 @@
   {
    "id": "120257433037700602",
    "name": "12-04-26 | Christmas 2026 | 02 Traditional Sourdough",
-   "status": "PAUSED",
+   "status": "ACTIVE",
    "start_time": "2026-12-04T05:19:00-08:00",
-   "end_time": "2026-12-07T23:59:00-08:00",
+   "end_time": "2026-12-11T23:59:00-08:00",
    "budget": 320.0,
    "spent": 84.54,
    "plan": 400,
@@ -154,10 +154,10 @@
    "start_time": "2026-12-02T05:19:00-08:00",
    "end_time": "2026-12-07T23:59:00-08:00",
    "budget": 944.0,
-   "spent": 524.8,
+   "spent": 540.61,
    "plan": 400,
-   "hyros_sales": 71,
-   "hyros_revenue": 2249.0
+   "hyros_sales": 73,
+   "hyros_revenue": 2307.0
   },
   {
    "id": "120257433040980602",
@@ -282,6 +282,13 @@
    "kind": "budget",
    "old": 787.0,
    "new": 944.0
+  },
+  {
+   "time": "2026-12-06T13:22:03+00:00",
+   "id": "120257433037750602",
+   "kind": "status",
+   "old": "Active",
+   "new": "Inactive"
   }
  ]
 }
