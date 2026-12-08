@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T00:53:10+00:00",
+ "updated": "2026-12-08T01:53:39+00:00",
  "plan_total": 6000,
  "coming_back": [],
  "adsets": [
@@ -118,7 +118,7 @@
    "start_time": "2026-12-07T05:19:00-08:00",
    "end_time": "2026-12-10T23:59:00-08:00",
    "budget": 400.0,
-   "spent": 51.82,
+   "spent": 57.38,
    "plan": 400,
    "hyros_sales": 0,
    "hyros_revenue": 0.0
@@ -142,7 +142,7 @@
    "start_time": "2026-12-04T05:19:00-08:00",
    "end_time": "2026-12-11T23:59:00-08:00",
    "budget": 320.0,
-   "spent": 149.99,
+   "spent": 152.46,
    "plan": 400,
    "hyros_sales": 7,
    "hyros_revenue": 212.0
@@ -150,14 +150,14 @@
   {
    "id": "120257432984750602",
    "name": "12-02-26 | Christmas 2026 | 01 Herbal Cold and Flu Remedies",
-   "status": "ACTIVE",
+   "status": "PAUSED",
    "start_time": "2026-12-02T05:19:00-08:00",
    "end_time": "2026-12-07T23:59:00-08:00",
    "budget": 944.0,
-   "spent": 872.91,
+   "spent": 881.35,
    "plan": 400,
-   "hyros_sales": 121,
-   "hyros_revenue": 3479.0
+   "hyros_sales": 122,
+   "hyros_revenue": 3508.0
   },
   {
    "id": "120257433040980602",
@@ -286,6 +286,13 @@
   {
    "time": "2026-12-06T13:22:03+00:00",
    "id": "120257433037750602",
+   "kind": "status",
+   "old": "Active",
+   "new": "Inactive"
+  },
+  {
+   "time": "2026-12-08T01:20:39+00:00",
+   "id": "120257432984750602",
    "kind": "status",
    "old": "Active",
    "new": "Inactive"
