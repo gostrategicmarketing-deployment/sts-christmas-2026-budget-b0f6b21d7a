@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08T11:58:37+00:00",
+ "updated": "2026-12-08T12:59:10+00:00",
  "plan_total": 6000,
  "coming_back": [],
  "adsets": [
@@ -114,11 +114,11 @@
   {
    "id": "120257433038530602",
    "name": "12-07-26 | Christmas 2026 | 04 Dehydrating",
-   "status": "ACTIVE",
+   "status": "PAUSED",
    "start_time": "2026-12-07T05:19:00-08:00",
    "end_time": "2026-12-10T23:59:00-08:00",
    "budget": 400.0,
-   "spent": 87.22,
+   "spent": 90.98,
    "plan": 400,
    "hyros_sales": 1,
    "hyros_revenue": 29.0
@@ -142,7 +142,7 @@
    "start_time": "2026-12-04T05:19:00-08:00",
    "end_time": "2026-12-11T23:59:00-08:00",
    "budget": 320.0,
-   "spent": 162.67,
+   "spent": 165.69,
    "plan": 400,
    "hyros_sales": 7,
    "hyros_revenue": 212.0
@@ -293,6 +293,13 @@
   {
    "time": "2026-12-08T01:20:39+00:00",
    "id": "120257432984750602",
+   "kind": "status",
+   "old": "Active",
+   "new": "Inactive"
+  },
+  {
+   "time": "2026-12-08T12:12:26+00:00",
+   "id": "120257433038530602",
    "kind": "status",
    "old": "Active",
    "new": "Inactive"
