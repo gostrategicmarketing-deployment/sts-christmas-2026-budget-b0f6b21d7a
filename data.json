@@ -1,8 +1,32 @@
 {
- "updated": "2026-12-08T13:59:36+00:00",
+ "updated": "2026-12-08T15:00:09+00:00",
  "plan_total": 6000,
  "coming_back": [],
  "adsets": [
+  {
+   "id": "120257578070420602",
+   "name": "12-23-26 | Christmas 2026 | 12 Survival Gardening",
+   "status": "ACTIVE",
+   "start_time": "2026-12-23T05:19:00-08:00",
+   "end_time": "2026-12-26T23:59:00-08:00",
+   "budget": 400.0,
+   "spent": 0.0,
+   "plan": 0,
+   "hyros_sales": 0,
+   "hyros_revenue": 0.0
+  },
+  {
+   "id": "120257578070080602",
+   "name": "12-21-26 | Christmas 2026 | 11 Bulk Pantry",
+   "status": "ACTIVE",
+   "start_time": "2026-12-21T05:19:00-08:00",
+   "end_time": "2026-12-24T23:59:00-08:00",
+   "budget": 400.0,
+   "spent": 0.0,
+   "plan": 0,
+   "hyros_sales": 0,
+   "hyros_revenue": 0.0
+  },
   {
    "id": "120257494257840602",
    "name": "12-02-26 | Christmas 2026 | 13 All Classes Gift - Copy",
@@ -118,7 +142,7 @@
    "start_time": "2026-12-07T05:19:00-08:00",
    "end_time": "2026-12-10T23:59:00-08:00",
    "budget": 400.0,
-   "spent": 91.41,
+   "spent": 91.46,
    "plan": 400,
    "hyros_sales": 1,
    "hyros_revenue": 29.0
@@ -142,7 +166,7 @@
    "start_time": "2026-12-04T05:19:00-08:00",
    "end_time": "2026-12-11T23:59:00-08:00",
    "budget": 320.0,
-   "spent": 168.63,
+   "spent": 172.16,
    "plan": 400,
    "hyros_sales": 7,
    "hyros_revenue": 212.0
