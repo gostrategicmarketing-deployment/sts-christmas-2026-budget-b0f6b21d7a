@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T10:22:13+00:00",
+ "updated": "2026-12-10T11:22:42+00:00",
  "plan_total": 6000,
  "coming_back": [],
  "adsets": [
@@ -126,11 +126,11 @@
   {
    "id": "120257433038770602",
    "name": "12-09-26 | Christmas 2026 | 05 Pressure Canning",
-   "status": "ACTIVE",
+   "status": "PAUSED",
    "start_time": "2026-12-09T05:19:00-08:00",
    "end_time": "2026-12-12T23:59:00-08:00",
    "budget": 400.0,
-   "spent": 82.56,
+   "spent": 84.03,
    "plan": 400,
    "hyros_sales": 1,
    "hyros_revenue": 29.0
@@ -166,7 +166,7 @@
    "start_time": "2026-12-04T05:19:00-08:00",
    "end_time": "2026-12-11T23:59:00-08:00",
    "budget": 384.0,
-   "spent": 259.53,
+   "spent": 260.44,
    "plan": 400,
    "hyros_sales": 13,
    "hyros_revenue": 386.0
@@ -334,6 +334,13 @@
    "kind": "budget",
    "old": 320.0,
    "new": 384.0
+  },
+  {
+   "time": "2026-12-10T10:50:33+00:00",
+   "id": "120257433038770602",
+   "kind": "status",
+   "old": "Active",
+   "new": "Inactive"
   }
  ]
 }
