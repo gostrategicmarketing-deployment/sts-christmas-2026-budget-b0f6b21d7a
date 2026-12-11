@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11T13:35:42+00:00",
+ "updated": "2026-12-11T14:36:11+00:00",
  "plan_total": 6000,
  "coming_back": [],
  "adsets": [
@@ -118,10 +118,10 @@
    "start_time": "2026-12-11T05:19:00-08:00",
    "end_time": "2026-12-14T23:59:00-08:00",
    "budget": 400.0,
-   "spent": 0.0,
+   "spent": 1.58,
    "plan": 400,
-   "hyros_sales": 0,
-   "hyros_revenue": 0.0
+   "hyros_sales": 1,
+   "hyros_revenue": 29.0
   },
   {
    "id": "120257433038770602",
@@ -162,11 +162,11 @@
   {
    "id": "120257433037700602",
    "name": "12-04-26 | Christmas 2026 | 02 Traditional Sourdough",
-   "status": "ACTIVE",
+   "status": "PAUSED",
    "start_time": "2026-12-04T05:19:00-08:00",
    "end_time": "2026-12-11T23:59:00-08:00",
    "budget": 384.0,
-   "spent": 334.65,
+   "spent": 336.06,
    "plan": 400,
    "hyros_sales": 14,
    "hyros_revenue": 415.0
@@ -338,6 +338,13 @@
   {
    "time": "2026-12-10T10:50:33+00:00",
    "id": "120257433038770602",
+   "kind": "status",
+   "old": "Active",
+   "new": "Inactive"
+  },
+  {
+   "time": "2026-12-11T13:41:09+00:00",
+   "id": "120257433037700602",
    "kind": "status",
    "old": "Active",
    "new": "Inactive"
