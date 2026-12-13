@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-13T10:58:07+00:00",
+ "updated": "2026-12-13T11:58:29+00:00",
  "plan_total": 6000,
  "coming_back": [],
  "adsets": [
   {
    "id": "120257631224760602",
    "name": "12-12-26 | Christmas 2026 | 15 Herbal Cold and Flu 40 Off",
-   "status": "PAUSED",
+   "status": "ACTIVE",
    "start_time": "2026-12-12T01:00:00-08:00",
    "end_time": "2026-12-25T23:59:00-08:00",
-   "budget": 1000.0,
-   "spent": 91.45,
+   "budget": 500.0,
+   "spent": 91.46,
    "plan": 0,
    "hyros_sales": 1,
    "hyros_revenue": 119.0
@@ -117,11 +117,11 @@
    "status": "ACTIVE",
    "start_time": "2026-12-12T05:19:00-08:00",
    "end_time": "2026-12-15T23:59:00-08:00",
-   "budget": 480.0,
-   "spent": 119.4,
+   "budget": 576.0,
+   "spent": 125.02,
    "plan": 400,
-   "hyros_sales": 24,
-   "hyros_revenue": 696.0
+   "hyros_sales": 26,
+   "hyros_revenue": 732.0
   },
   {
    "id": "120257433039360602",
@@ -129,8 +129,8 @@
    "status": "ACTIVE",
    "start_time": "2026-12-11T05:19:00-08:00",
    "end_time": "2026-12-14T23:59:00-08:00",
-   "budget": 480.0,
-   "spent": 246.04,
+   "budget": 400.0,
+   "spent": 250.96,
    "plan": 400,
    "hyros_sales": 21,
    "hyros_revenue": 627.0
@@ -138,9 +138,9 @@
   {
    "id": "120257433038770602",
    "name": "12-09-26 | Christmas 2026 | 05 Pressure Canning",
-   "status": "PAUSED",
+   "status": "ACTIVE",
    "start_time": "2026-12-09T05:19:00-08:00",
-   "end_time": "2026-12-12T23:59:00-08:00",
+   "end_time": "2026-12-17T23:59:00-08:00",
    "budget": 400.0,
    "spent": 86.34,
    "plan": 400,
@@ -381,6 +381,41 @@
    "kind": "status",
    "old": "Active",
    "new": "Inactive"
+  },
+  {
+   "time": "2026-12-13T11:49:17+00:00",
+   "id": "120257433038770602",
+   "kind": "status",
+   "old": "Inactive",
+   "new": "Active"
+  },
+  {
+   "time": "2026-12-13T11:49:50+00:00",
+   "id": "120257433039360602",
+   "kind": "budget",
+   "old": 480.0,
+   "new": 400.0
+  },
+  {
+   "time": "2026-12-13T11:50:11+00:00",
+   "id": "120257433039440602",
+   "kind": "budget",
+   "old": 480.0,
+   "new": 576.0
+  },
+  {
+   "time": "2026-12-13T11:50:52+00:00",
+   "id": "120257631224760602",
+   "kind": "budget",
+   "old": 1000.0,
+   "new": 500.0
+  },
+  {
+   "time": "2026-12-13T11:51:01+00:00",
+   "id": "120257631224760602",
+   "kind": "status",
+   "old": "Inactive",
+   "new": "Active"
   }
  ]
 }
