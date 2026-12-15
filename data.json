@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T23:15:35+00:00",
+ "updated": "2026-12-15T00:16:05+00:00",
  "plan_total": 6000,
  "coming_back": [],
  "adsets": [
@@ -46,7 +46,7 @@
    "start_time": "2026-12-14T08:51:00-08:00",
    "end_time": "2026-12-23T23:59:00-08:00",
    "budget": 600.0,
-   "spent": 25.36,
+   "spent": 30.13,
    "plan": 0,
    "hyros_sales": 5,
    "hyros_revenue": 145.0
@@ -106,10 +106,10 @@
    "start_time": "2026-12-14T05:19:00-08:00",
    "end_time": "2026-12-17T23:59:00-08:00",
    "budget": 400.0,
-   "spent": 61.07,
+   "spent": 67.5,
    "plan": 400,
-   "hyros_sales": 7,
-   "hyros_revenue": 181.0
+   "hyros_sales": 8,
+   "hyros_revenue": 188.0
   },
   {
    "id": "120257433039440602",
@@ -118,22 +118,22 @@
    "start_time": "2026-12-12T05:19:00-08:00",
    "end_time": "2026-12-15T23:59:00-08:00",
    "budget": 576.0,
-   "spent": 350.42,
+   "spent": 360.35,
    "plan": 400,
-   "hyros_sales": 50,
-   "hyros_revenue": 1393.0
+   "hyros_sales": 51,
+   "hyros_revenue": 1422.0
   },
   {
    "id": "120257433039360602",
    "name": "12-11-26 | Christmas 2026 | 06 Artisanal Cheeses",
-   "status": "ACTIVE",
+   "status": "PAUSED",
    "start_time": "2026-12-11T05:19:00-08:00",
    "end_time": "2026-12-14T23:59:00-08:00",
    "budget": 400.0,
-   "spent": 371.99,
+   "spent": 374.28,
    "plan": 400,
-   "hyros_sales": 29,
-   "hyros_revenue": 868.0
+   "hyros_sales": 31,
+   "hyros_revenue": 935.0
   },
   {
    "id": "120257433038770602",
@@ -444,6 +444,13 @@
    "kind": "status",
    "old": "Inactive",
    "new": "Active"
+  },
+  {
+   "time": "2026-12-14T23:20:20+00:00",
+   "id": "120257433039360602",
+   "kind": "status",
+   "old": "Active",
+   "new": "Inactive"
   }
  ]
 }
