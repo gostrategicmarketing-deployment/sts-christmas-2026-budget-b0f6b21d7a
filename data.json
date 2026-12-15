@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15T15:23:52+00:00",
+ "updated": "2026-12-15T16:24:22+00:00",
  "plan_total": 6000,
  "coming_back": [],
  "adsets": [
@@ -46,10 +46,10 @@
    "start_time": "2026-12-14T08:51:00-08:00",
    "end_time": "2026-12-23T23:59:00-08:00",
    "budget": 600.0,
-   "spent": 61.81,
+   "spent": 65.16,
    "plan": 0,
-   "hyros_sales": 6,
-   "hyros_revenue": 174.0
+   "hyros_sales": 8,
+   "hyros_revenue": 241.0
   },
   {
    "id": "120257433041470602",
@@ -106,7 +106,7 @@
    "start_time": "2026-12-14T05:19:00-08:00",
    "end_time": "2026-12-17T23:59:00-08:00",
    "budget": 400.0,
-   "spent": 133.64,
+   "spent": 138.4,
    "plan": 400,
    "hyros_sales": 11,
    "hyros_revenue": 284.0
@@ -118,7 +118,7 @@
    "start_time": "2026-12-12T05:19:00-08:00",
    "end_time": "2026-12-15T23:59:00-08:00",
    "budget": 576.0,
-   "spent": 454.54,
+   "spent": 463.33,
    "plan": 400,
    "hyros_sales": 62,
    "hyros_revenue": 1737.0
