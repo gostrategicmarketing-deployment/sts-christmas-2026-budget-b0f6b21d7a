@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T13:34:54+00:00",
+ "updated": "2026-12-16T14:35:30+00:00",
  "plan_total": 6000,
  "coming_back": [],
  "adsets": [
@@ -46,7 +46,7 @@
    "start_time": "2026-12-14T08:51:00-08:00",
    "end_time": "2026-12-23T23:59:00-08:00",
    "budget": 600.0,
-   "spent": 125.39,
+   "spent": 128.76,
    "plan": 0,
    "hyros_sales": 12,
    "hyros_revenue": 357.0
@@ -94,7 +94,7 @@
    "start_time": "2026-12-16T05:19:00-08:00",
    "end_time": "2026-12-19T23:59:00-08:00",
    "budget": 400.0,
-   "spent": 0.0,
+   "spent": 5.3,
    "plan": 400,
    "hyros_sales": 0,
    "hyros_revenue": 0.0
@@ -106,19 +106,19 @@
    "start_time": "2026-12-14T05:19:00-08:00",
    "end_time": "2026-12-17T23:59:00-08:00",
    "budget": 400.0,
-   "spent": 226.54,
+   "spent": 231.73,
    "plan": 400,
-   "hyros_sales": 20,
-   "hyros_revenue": 532.0
+   "hyros_sales": 22,
+   "hyros_revenue": 590.0
   },
   {
    "id": "120257433039440602",
    "name": "12-12-26 | Christmas 2026 | 07 Herbal First Aid",
    "status": "ACTIVE",
    "start_time": "2026-12-12T05:19:00-08:00",
-   "end_time": "2026-12-15T23:59:00-08:00",
-   "budget": 576.0,
-   "spent": 574.11,
+   "end_time": "2026-12-19T23:59:00-08:00",
+   "budget": 691.0,
+   "spent": 577.63,
    "plan": 400,
    "hyros_sales": 73,
    "hyros_revenue": 2056.0
@@ -192,8 +192,8 @@
    "budget": 944.0,
    "spent": 886.26,
    "plan": 400,
-   "hyros_sales": 129,
-   "hyros_revenue": 3660.0
+   "hyros_sales": 130,
+   "hyros_revenue": 3689.0
   },
   {
    "id": "120257433040980602",
@@ -451,6 +451,13 @@
    "kind": "status",
    "old": "Active",
    "new": "Inactive"
+  },
+  {
+   "time": "2026-12-16T13:36:28+00:00",
+   "id": "120257433039440602",
+   "kind": "budget",
+   "old": 576.0,
+   "new": 691.0
   }
  ]
 }
