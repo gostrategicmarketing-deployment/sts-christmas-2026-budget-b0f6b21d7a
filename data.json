@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16T21:39:21+00:00",
+ "updated": "2026-12-16T22:39:36+00:00",
  "plan_total": 6000,
  "coming_back": [],
  "adsets": [
@@ -45,8 +45,8 @@
    "status": "ACTIVE",
    "start_time": "2026-12-14T08:51:00-08:00",
    "end_time": "2026-12-23T23:59:00-08:00",
-   "budget": 600.0,
-   "spent": 147.44,
+   "budget": 720.0,
+   "spent": 150.55,
    "plan": 0,
    "hyros_sales": 19,
    "hyros_revenue": 659.0
@@ -93,11 +93,11 @@
    "status": "ACTIVE",
    "start_time": "2026-12-16T05:19:00-08:00",
    "end_time": "2026-12-19T23:59:00-08:00",
-   "budget": 400.0,
-   "spent": 41.54,
+   "budget": 320.0,
+   "spent": 45.51,
    "plan": 400,
-   "hyros_sales": 1,
-   "hyros_revenue": 29.0
+   "hyros_sales": 2,
+   "hyros_revenue": 58.0
   },
   {
    "id": "120257433040080602",
@@ -105,11 +105,11 @@
    "status": "ACTIVE",
    "start_time": "2026-12-14T05:19:00-08:00",
    "end_time": "2026-12-17T23:59:00-08:00",
-   "budget": 400.0,
-   "spent": 248.16,
+   "budget": 480.0,
+   "spent": 251.48,
    "plan": 400,
-   "hyros_sales": 25,
-   "hyros_revenue": 677.0
+   "hyros_sales": 26,
+   "hyros_revenue": 706.0
   },
   {
    "id": "120257433039440602",
@@ -117,8 +117,8 @@
    "status": "ACTIVE",
    "start_time": "2026-12-12T05:19:00-08:00",
    "end_time": "2026-12-19T23:59:00-08:00",
-   "budget": 691.0,
-   "spent": 585.97,
+   "budget": 829.0,
+   "spent": 587.63,
    "plan": 400,
    "hyros_sales": 75,
    "hyros_revenue": 2114.0
@@ -458,6 +458,34 @@
    "kind": "budget",
    "old": 576.0,
    "new": 691.0
+  },
+  {
+   "time": "2026-12-16T21:54:47+00:00",
+   "id": "120257494257840602",
+   "kind": "budget",
+   "old": 600.0,
+   "new": 720.0
+  },
+  {
+   "time": "2026-12-16T21:54:47+00:00",
+   "id": "120257433040710602",
+   "kind": "budget",
+   "old": 400.0,
+   "new": 320.0
+  },
+  {
+   "time": "2026-12-16T21:54:47+00:00",
+   "id": "120257433040080602",
+   "kind": "budget",
+   "old": 400.0,
+   "new": 480.0
+  },
+  {
+   "time": "2026-12-16T21:54:47+00:00",
+   "id": "120257433039440602",
+   "kind": "budget",
+   "old": 691.0,
+   "new": 829.0
   }
  ]
 }
