@@ -1,8 +1,20 @@
 {
- "updated": "2026-12-18T15:01:31+00:00",
+ "updated": "2026-12-18T16:02:00+00:00",
  "plan_total": 6000,
  "coming_back": [],
  "adsets": [
+  {
+   "id": "120257721146080602",
+   "name": "12-12-26 | Christmas 2026 | 15 Herbal Cold and Flu 40 Off - Copy",
+   "status": "ACTIVE",
+   "start_time": "2026-12-26T01:30:00-08:00",
+   "end_time": "2026-12-31T23:59:00-08:00",
+   "budget": 600.0,
+   "spent": 0.0,
+   "plan": 0,
+   "hyros_sales": 0,
+   "hyros_revenue": 0.0
+  },
   {
    "id": "120257631224760602",
    "name": "12-12-26 | Christmas 2026 | 15 Herbal Cold and Flu 40 Off",
@@ -45,19 +57,19 @@
    "status": "ACTIVE",
    "start_time": "2026-12-14T08:51:00-08:00",
    "end_time": "2026-12-23T23:59:00-08:00",
-   "budget": 720.0,
-   "spent": 274.84,
+   "budget": 864.0,
+   "spent": 279.58,
    "plan": 0,
-   "hyros_sales": 27,
-   "hyros_revenue": 891.0
+   "hyros_sales": 33,
+   "hyros_revenue": 1065.0
   },
   {
    "id": "120257433041470602",
    "name": "12-25-26 | Christmas 2026 | 14 Eggnog 40",
    "status": "ACTIVE",
-   "start_time": "2026-12-25T00:00:00-08:00",
+   "start_time": "2026-12-26T00:00:00-08:00",
    "end_time": "2026-12-31T23:59:00-08:00",
-   "budget": 400.0,
+   "budget": 600.0,
    "spent": 0.0,
    "plan": 400,
    "hyros_sales": 0,
@@ -82,7 +94,7 @@
    "start_time": "2026-12-18T05:19:00-08:00",
    "end_time": "2026-12-21T23:59:00-08:00",
    "budget": 400.0,
-   "spent": 7.12,
+   "spent": 11.15,
    "plan": 400,
    "hyros_sales": 1,
    "hyros_revenue": 29.0
@@ -102,11 +114,11 @@
   {
    "id": "120257433040080602",
    "name": "12-14-26 | Christmas 2026 | 08 Raising Pastured Meat Chickens",
-   "status": "ACTIVE",
+   "status": "PAUSED",
    "start_time": "2026-12-14T05:19:00-08:00",
    "end_time": "2026-12-17T23:59:00-08:00",
    "budget": 480.0,
-   "spent": 479.24,
+   "spent": 479.26,
    "plan": 400,
    "hyros_sales": 32,
    "hyros_revenue": 907.0
@@ -116,12 +128,12 @@
    "name": "12-12-26 | Christmas 2026 | 07 Herbal First Aid",
    "status": "ACTIVE",
    "start_time": "2026-12-12T05:19:00-08:00",
-   "end_time": "2026-12-19T23:59:00-08:00",
-   "budget": 829.0,
-   "spent": 717.85,
+   "end_time": "2026-12-25T23:59:00-08:00",
+   "budget": 994.0,
+   "spent": 722.68,
    "plan": 400,
-   "hyros_sales": 97,
-   "hyros_revenue": 2673.0
+   "hyros_sales": 99,
+   "hyros_revenue": 2731.0
   },
   {
    "id": "120257433039360602",
@@ -461,20 +473,6 @@
   },
   {
    "time": "2026-12-16T21:54:47+00:00",
-   "id": "120257494257840602",
-   "kind": "budget",
-   "old": 600.0,
-   "new": 720.0
-  },
-  {
-   "time": "2026-12-16T21:54:47+00:00",
-   "id": "120257433040710602",
-   "kind": "budget",
-   "old": 400.0,
-   "new": 320.0
-  },
-  {
-   "time": "2026-12-16T21:54:47+00:00",
    "id": "120257433040080602",
    "kind": "budget",
    "old": 400.0,
@@ -488,11 +486,53 @@
    "new": 829.0
   },
   {
+   "time": "2026-12-16T21:54:47+00:00",
+   "id": "120257433040710602",
+   "kind": "budget",
+   "old": 400.0,
+   "new": 320.0
+  },
+  {
+   "time": "2026-12-16T21:54:47+00:00",
+   "id": "120257494257840602",
+   "kind": "budget",
+   "old": 600.0,
+   "new": 720.0
+  },
+  {
    "time": "2026-12-17T21:13:58+00:00",
    "id": "120257433040710602",
    "kind": "status",
    "old": "Active",
    "new": "Inactive"
+  },
+  {
+   "time": "2026-12-18T15:28:11+00:00",
+   "id": "120257433040080602",
+   "kind": "status",
+   "old": "Active",
+   "new": "Inactive"
+  },
+  {
+   "time": "2026-12-18T15:29:15+00:00",
+   "id": "120257433041470602",
+   "kind": "budget",
+   "old": 400.0,
+   "new": 600.0
+  },
+  {
+   "time": "2026-12-18T15:30:01+00:00",
+   "id": "120257433039440602",
+   "kind": "budget",
+   "old": 829.0,
+   "new": 994.0
+  },
+  {
+   "time": "2026-12-18T15:30:18+00:00",
+   "id": "120257494257840602",
+   "kind": "budget",
+   "old": 720.0,
+   "new": 864.0
   }
  ]
 }
