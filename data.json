@@ -1,16 +1,16 @@
 {
- "updated": "2026-12-27T00:00:58+00:00",
+ "updated": "2026-12-27T01:01:18+00:00",
  "plan_total": 6000,
  "coming_back": [],
  "adsets": [
   {
    "id": "120257721146080602",
    "name": "12-12-26 | Christmas 2026 | 15 Herbal Cold and Flu 40 Off - Copy",
-   "status": "ACTIVE",
+   "status": "PAUSED",
    "start_time": "2026-12-26T01:30:00-08:00",
    "end_time": "2026-12-31T23:59:00-08:00",
    "budget": 600.0,
-   "spent": 63.93,
+   "spent": 65.28,
    "plan": 0,
    "hyros_sales": 0,
    "hyros_revenue": 0.0
@@ -30,11 +30,11 @@
   {
    "id": "120257578070420602",
    "name": "12-23-26 | Christmas 2026 | 12 Survival Gardening",
-   "status": "ACTIVE",
+   "status": "PAUSED",
    "start_time": "2026-12-23T05:19:00-08:00",
    "end_time": "2026-12-26T23:59:00-08:00",
    "budget": 400.0,
-   "spent": 368.76,
+   "spent": 370.69,
    "plan": 0,
    "hyros_sales": 23,
    "hyros_revenue": 685.0
@@ -70,7 +70,7 @@
    "start_time": "2026-12-26T00:00:00-08:00",
    "end_time": "2026-12-31T23:59:00-08:00",
    "budget": 600.0,
-   "spent": 68.66,
+   "spent": 73.5,
    "plan": 400,
    "hyros_sales": 3,
    "hyros_revenue": 257.0
@@ -130,7 +130,7 @@
    "start_time": "2026-12-12T05:19:00-08:00",
    "end_time": "2026-12-28T23:59:00-08:00",
    "budget": 1430.0,
-   "spent": 1234.53,
+   "spent": 1234.93,
    "plan": 400,
    "hyros_sales": 154,
    "hyros_revenue": 4298.0
@@ -600,6 +600,20 @@
   {
    "time": "2026-12-26T17:02:06+00:00",
    "id": "120257433039440602",
+   "kind": "status",
+   "old": "Active",
+   "new": "Inactive"
+  },
+  {
+   "time": "2026-12-27T00:06:14+00:00",
+   "id": "120257578070420602",
+   "kind": "status",
+   "old": "Active",
+   "new": "Inactive"
+  },
+  {
+   "time": "2026-12-27T00:06:16+00:00",
+   "id": "120257721146080602",
    "kind": "status",
    "old": "Active",
    "new": "Inactive"
