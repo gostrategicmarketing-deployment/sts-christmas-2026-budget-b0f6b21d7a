@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30T19:54:32+00:00",
+ "updated": "2026-12-30T20:55:07+00:00",
  "plan_total": 6000,
  "coming_back": [],
  "adsets": [
@@ -66,11 +66,11 @@
   {
    "id": "120257433041470602",
    "name": "12-25-26 | Christmas 2026 | 14 Eggnog 40",
-   "status": "ACTIVE",
+   "status": "CAMPAIGN_PAUSED",
    "start_time": "2026-12-26T00:00:00-08:00",
    "end_time": "2026-12-31T23:59:00-08:00",
    "budget": 600.0,
-   "spent": 449.24,
+   "spent": 454.19,
    "plan": 400,
    "hyros_sales": 14,
    "hyros_revenue": 604.4
